@@ -1,0 +1,5 @@
+We believe that choosing an ArrayList over a LinkedList for the three fields is better for the runtime
+performance of the different methods. This is because adding in bulk to an ArrayList is faster and easier than for
+a LinkedList. In addition, due to the simpler indexing in an ArrayList, accessing values and sorting the list is more
+optimal. Regarding batch processing and real time processing ArrayList truly is a better option for both due to its
+faster iteration, sorting, and appending new elements.

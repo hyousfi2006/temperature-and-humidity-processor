@@ -1,0 +1,14 @@
+---
+:id: 289953117
+:submitters:
+- :name: Anastasia Kelnik
+  :email: akelnik@wpi.edu
+- :name: Hadjar Yousfi
+  :email: hyousfi@wpi.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2024-11-17 18:49:40.388689000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2024-11-17 10:49:40.388689000 Z
+:status: processed
+:score: 77.0
